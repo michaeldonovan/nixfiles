@@ -101,12 +101,12 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1793865203,
-        "narHash": "sha256-/cpdPHaySDIyCgZI6EWngiM6jK3YLUNzv1b7lTzy6Bk=",
-        "rev": "c56a87d8e41ce69bd2af57eb35dcc117a9dfca33",
-        "revCount": 1017918,
+        "lastModified": 1794756927,
+        "narHash": "sha256-IfuPcOpwC+bYvBdtUhA9hHhY7xV7k9T5LeOTZFiJB4o=",
+        "rev": "b349185bb79c7cf7ad8ea8c097931730bf473c71",
+        "revCount": 1018852,
         "type": "tarball",
-        "url": "https://api.flakehub.com/f/pinned/DeterminateSystems/nixpkgs-26.05-chilled/0.1.1017918%2Brev-c56a87d8e41ce69bd2af57eb35dcc117a9dfca33/01a1e7ff-603c-7131-a503-bf45d4c5c752/source.tar.gz"
+        "url": "https://api.flakehub.com/f/pinned/DeterminateSystems/nixpkgs-26.05-chilled/0.1.1018852%2Brev-b349185bb79c7cf7ad8ea8c097931730bf473c71/01a20c0c-3b43-7040-b2c8-80f62c4a6b8b/source.tar.gz"
       },
       "original": {
         "type": "tarball",
@@ -157,11 +157,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795232670,
-        "narHash": "sha256-bnQM/fTgy+1scxpswVHqeJcqt5QhU+mdoeXrEOSAvtM=",
+        "lastModified": 1795401060,
+        "narHash": "sha256-ARM+CJeaL1QZw5MYr0Eb3qECRRz2HNC6dfaxIfbv4Xg=",
         "owner": "Shrub24",
         "repo": "Pi-Bolt.nix",
-        "rev": "50044a887cfcb3e1793feaa4193e5b5ae6f5fcd3",
+        "rev": "91613a1292491f46fd0aa5acf18ddd64ca5a0404",
         "type": "github"
       },
       "original": {
@@ -173,16 +173,16 @@
     "pi-bolt_2": {
       "flake": false,
       "locked": {
-        "lastModified": 1794375206,
-        "narHash": "sha256-Dx5i+i9nbPKQ4mdBye2V6GA0NPD/I2hAzN0ZAqhPKms=",
+        "lastModified": 1795304008,
+        "narHash": "sha256-NXVzdKUQN2bMCn1RMwTCLEUlgIckPVqZH+UA8XSbWxI=",
         "owner": "opensec-git",
         "repo": "Pi-Bolt",
-        "rev": "e1eb3f775369b10bdfc27e503e6d51b0f1039d88",
+        "rev": "16e30f07d44527d7744be093748179e26fd56c71",
         "type": "github"
       },
       "original": {
         "owner": "opensec-git",
-        "ref": "bolt-v1.2.1",
+        "ref": "bolt-v1.3.0",
         "repo": "Pi-Bolt",
         "type": "github"
       }
