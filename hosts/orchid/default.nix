@@ -6,10 +6,11 @@ in
   imports = [
   ];
 
-  boot.loader.grub.device = "/dev/sda";
+  boot.loader.grub.device = "/dev/disk/by-id/scsi-0QEMU_QEMU_HARDDISK_drive-scsi0";
+  networking.hostId = "22c6e578";
+
   boot.supportedFilesystems = [ "zfs" ];
   boot.kernelParams = [ "zfs.zfs_arc_max=0" ];
-  networking.hostId = "22c6e578";
   boot.zfs.extraPools = [ "orchid" ];
   services.zfs = {
     autoScrub.enable = true;
@@ -26,6 +27,17 @@ in
       };
     };
   };
+
+  # fileSystems."/orchid" = {
+  #   device = "orchid";
+  #   fsType = "virtiofs";
+  #   options = [
+  #     "nofail"
+  #   ];
+  # };
+  #
+  # systemd.services.docker.after = [ "orchid.mount"];
+  # systemd.services.docker.requires = [ "orchid.mount"];
 
   services.rpcbind.enable = true; # needed for NFS
 
