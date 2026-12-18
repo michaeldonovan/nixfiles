@@ -2,7 +2,7 @@
 
 let
   direnvPackage =
-    if pkgs.stdenv.isDarwin then
+    if pkgs.stdenv.hostPlatform.isDarwin then
       pkgs.direnv.overrideAttrs (_: {
         # direnv's fish test suite is currently unreliable on Darwin here and
         # blocks local darwin-rebuilds.
