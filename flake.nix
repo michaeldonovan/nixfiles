@@ -1,6 +1,6 @@
 {
   inputs = {
-    nixpkgs.url = "https://flakehub.com/f/DeterminateSystems/nixpkgs-26.05-chilled/0.1";
+    nixpkgs.url = "github:NixOS/nixpkgs/26.11";
     utils.url = "github:gytis-ivaskevicius/flake-utils-plus";
 
     vscode-server = {
@@ -13,12 +13,12 @@
     };
 
     home-manager = {
-      url = "github:nix-community/home-manager/release-26.05";
+      url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
     nix-darwin = {
-      url = "github:LnL7/nix-darwin/nix-darwin-26.05";
+      url = "github:LnL7/nix-darwin/nix-darwin-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
